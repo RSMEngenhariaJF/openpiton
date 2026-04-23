@@ -1,0 +1,20 @@
+# Vivado project files gerados durante a simulacao
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.xpr
+*.xsa
+*.bit
+*.ltx
+vivado_project/
+.Xil/
+
+# Arquivos gerados pelo PyHP preprocessing (nao versionar)
+# Estes sao gerados automaticamente pelo run.tcl
+# define.tmp.h e define.h ficam no repo OpenPiton, nao aqui
+
+# Windows
+Thumbs.db
+desktop.ini
